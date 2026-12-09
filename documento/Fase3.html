@@ -1,0 +1,183 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><title>SafeGuard PME - Fase 3</title><style>
+:root{--navy:#12253b;--ink:#1c2c3d;--blue:#145e8d;--teal:#0e8f8b;--mut:#52677b;--line:#d9e3ea;--bg:#f2f7fa;--tealbg:#e5f5f3;--amber:#b86b19;--red:#b54a47}
+*{box-sizing:border-box}html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{margin:0;font-family:'DejaVu Sans','Segoe UI',Arial,sans-serif;color:var(--ink);font-size:9pt;line-height:1.42}
+@page{size:A4;margin:19mm 15mm 17mm 15mm;
+  @top-left-corner{content:"";border-top:3.2mm solid #12253b}
+  @top-left{content:"SAFEGUARD PME";border-top:3.2mm solid #12253b;font:700 8.4pt 'DejaVu Sans','Segoe UI',sans-serif;letter-spacing:.07em;color:#12253b;vertical-align:top;padding-top:4.2mm;white-space:nowrap}
+  @top-center{content:"";border-top:3.2mm solid #12253b}
+  @top-right{content:"";border-top:3.2mm solid #12253b;font:400 7pt 'DejaVu Sans','Segoe UI',sans-serif;color:#52677b;vertical-align:top;padding-top:4.6mm;white-space:nowrap}
+  @top-right-corner{content:"";border-top:3.2mm solid #12253b}
+  @bottom-left{content:"FASE 3  |  PLATAFORMA DE CONSULTORIA EM TI E CIBERSEGURANÇA";font:400 6.6pt 'DejaVu Sans','Segoe UI',sans-serif;color:#52677b;border-top:1px solid #d9e3ea;padding-top:2.5mm;vertical-align:top;white-space:nowrap}
+  @bottom-center{content:"";border-top:1px solid #d9e3ea}
+  @bottom-right{content:counter(page);font:700 7.5pt 'DejaVu Sans','Segoe UI',sans-serif;color:#145e8d;border-top:1px solid #d9e3ea;padding-top:2.5mm;vertical-align:top}}
+@page cover{margin:0;@top-left-corner{content:none;border:none}@top-left{content:none;border:none}@top-center{content:none;border:none}@top-right{content:none;border:none}@top-right-corner{content:none;border:none}@bottom-left{content:none;border:none}@bottom-center{content:none;border:none}@bottom-right{content:none;border:none}}
+@page s01{@top-right{content:"01  •  Equipe e entrega"}}
+@page s02{@top-right{content:"02  •  Arquitetura da solução"}}
+@page s03{@top-right{content:"03  •  Jornada do usuário"}}
+@page s04{@top-right{content:"04  •  Diagnóstico e pontuação"}}
+@page s05{@top-right{content:"05  •  Recomendações, investimento e plano"}}
+@page s06{@top-right{content:"06  •  Analisador de websites"}}
+@page s07{@top-right{content:"07  •  Assistente, relatórios e administração"}}
+@page s08{@top-right{content:"08  •  Segurança da plataforma"}}
+@page s09{@top-right{content:"09  •  Banco de dados (v2)"}}
+@page s10{@top-right{content:"10  •  Testes e validação"}}
+@page s11{@top-right{content:"11  •  Limitações e próximos passos"}}
+.sec.s01{page:s01}.sec.s02{page:s02}.sec.s03{page:s03}.sec.s04{page:s04}.sec.s05{page:s05}.sec.s06{page:s06}.sec.s07{page:s07}.sec.s08{page:s08}.sec.s09{page:s09}.sec.s10{page:s10}.sec.s11{page:s11}
+.cover{page:cover;height:297mm;width:210mm;background:#12253b;color:#fff;position:relative;break-after:page;overflow:hidden}
+.cover .c1{position:absolute;right:-48mm;top:-52mm;width:150mm;height:150mm;border-radius:50%;background:#163c53}
+.cover .c2{position:absolute;left:-26mm;bottom:-22mm;width:62mm;height:62mm;border-radius:50%;background:#16475a}
+.cover .shield{position:absolute;right:30mm;top:150mm;width:36mm}
+.cover .top{position:absolute;left:17mm;top:22mm;font-size:7pt;letter-spacing:.14em;color:#7ed8cf;font-weight:700}
+.cover .fase{position:absolute;left:17mm;top:52mm;font-size:10pt;letter-spacing:.14em;color:#7ed8cf;font-weight:700}
+.cover h1{position:absolute;left:17mm;top:68mm;font-size:27pt;line-height:1.26;margin:0;font-weight:700}
+.cover .rule{position:absolute;left:17mm;top:124mm;width:30mm;height:1.1mm;background:#0e8f8b}
+.cover .sg{position:absolute;left:17mm;top:133mm;font-size:14pt;font-weight:700}
+.cover .sub{position:absolute;left:17mm;top:143mm;font-size:8.6pt;color:#bbd5df;width:110mm;line-height:1.5}
+.cover .int{position:absolute;left:17mm;top:226mm}.cover .int h2{font-size:7pt;letter-spacing:.14em;color:#7ed8cf;margin:0 0 4mm}
+.cover .int p{margin:0 0 3.6mm;font-size:10.5pt;font-weight:700}
+.cover .linha{position:absolute;left:17mm;right:17mm;top:262mm;height:.8mm;background:#52677b}
+.cover .rod{position:absolute;left:17mm;top:268mm;font-size:7.4pt;color:#bbd5df}
+.sec{break-before:page}
+.num{font-size:9pt;font-weight:700;color:var(--teal);letter-spacing:.1em}
+h2{font-size:19pt;margin:1mm 0 2mm;color:var(--navy);line-height:1.15}
+.lead{margin:0 0 4mm;color:var(--mut);font-size:9.5pt}
+h3{font-size:10.5pt;margin:5mm 0 2mm;color:var(--blue);break-after:avoid}
+p{margin:0 0 2.5mm}
+.painel{background:var(--bg);border:1px solid var(--line);border-left:3px solid var(--teal);border-radius:3px;padding:3mm 4mm;margin:3mm 0;font-size:8.8pt;break-inside:avoid}
+.painel.alerta{border-left-color:var(--amber)}
+.kpis{display:flex;gap:4mm;margin:2mm 0 3mm}.kpi{flex:1;background:var(--tealbg);border-radius:3px;padding:2mm 4mm}
+.kpi b{display:block;font-size:17pt;color:var(--blue);line-height:1.1}.kpi span{font-size:7.8pt;color:var(--mut)}
+table{border-collapse:collapse;width:100%;margin:1mm 0 3mm}
+th{background:var(--navy);color:#fff;text-align:left;font-size:7.6pt;letter-spacing:.04em;padding:1.6mm 2mm;font-weight:700}
+td{border-bottom:1px solid var(--line);padding:1.5mm 2mm;vertical-align:top;font-size:8.2pt}
+tr{break-inside:avoid}tr:nth-child(even) td{background:#fafcfd}
+.diagrama{border:1px solid var(--line);border-radius:3px;padding:2mm;background:#fff}.diagrama svg{width:100%;height:auto}
+.legenda{font-size:7.2pt;color:var(--mut);margin-top:1.5mm}
+ul.dec{padding-left:4.5mm;font-size:8.6pt;line-height:1.4;margin:0}ul.dec li{margin-bottom:1mm}
+.duas{display:grid;grid-template-columns:1.1fr 1fr;gap:5mm;margin-top:2mm}
+figure.print{margin:3mm 0 4mm;break-inside:avoid}
+figure.print img{max-width:100%;max-height:112mm;margin:0 auto;border:1px solid var(--line);border-radius:3px;display:block}
+figure.print figcaption{font-size:7.4pt;color:var(--mut);margin-top:1.5mm}</style></head><body>
+<div class="cover"><div class="c1"></div><div class="c2"></div><svg class="shield" viewBox="0 0 24 24" fill="none" stroke="#0e8f8b" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+  <div class="top">SISTEMAS DE INFORMAÇÃO</div><div class="fase">FASE 3</div>
+  <h1>PLATAFORMA DE<br>CONSULTORIA EM TI<br>E CIBERSEGURANÇA</h1>
+  <div class="rule"></div><div class="sg">SafeGuard PME</div>
+  <div class="sub">Aplicação web que diagnostica a maturidade de TI e segurança de pequenas e médias empresas, recomenda melhorias com custos estimados e analisa a segurança pública de websites.</div>
+  <div class="int"><h2>INTEGRANTES</h2><p>Marcelo Andrejov Junior</p><p>João Breis</p></div>
+  <div class="linha"></div><div class="rod">Trabalho acadêmico &nbsp;•&nbsp; 2026</div>
+</div>
+<div class="sec s01"><div class="num">01</div><h2>Equipe e entrega</h2><div class="lead">Identificação da equipe e o que a Fase 3 entrega a partir do banco da Fase 2.</div>
+  <h3>Integrantes da equipe</h3>
+  <table><tbody><tr><td>Marcelo Andrejov Junior</td></tr><tr><td>João Breis</td></tr></tbody></table>
+  <h3>O que esta fase entrega</h3>
+  <div class="kpis"><div class="kpi"><b>22</b><span>telas</span></div><div class="kpi"><b>28</b><span>rotas de API</span></div><div class="kpi"><b>19</b><span>tabelas no MySQL</span></div><div class="kpi"><b>118</b><span>testes automatizados</span></div></div>
+  <div class="kpis"><div class="kpi"><b>81</b><span>perguntas em 10 etapas</span></div><div class="kpi"><b>9</b><span>categorias de maturidade</span></div><div class="kpi"><b>32</b><span>recomendações com custo</span></div><div class="kpi"><b>24</b><span>verificações de website</span></div></div>
+  <div class="painel">A Fase 3 transforma o projeto do banco da Fase 2 numa <strong>aplicação web funcional e responsiva</strong>, em português do Brasil, que faz o diagnóstico de maturidade de TI e cibersegurança de pequenas e médias empresas, explica os riscos em linguagem simples, recomenda melhorias com faixas de custo, monta o plano de ação e analisa de forma passiva a segurança pública de um website.</div>
+  <h3>Decisões tomadas no início da fase</h3>
+  <table class=""><thead><tr><th>Tema</th><th>Decisão</th><th>Motivo</th></tr></thead><tbody><tr><td>Banco de dados</td><td>MySQL 8.4 (o enunciado sugeria PostgreSQL)</td><td>Mantém o SGBD da Fase 2 e o usado na disciplina</td></tr><tr><td>Modelo de dados</td><td>Evoluir o modelo da Fase 2 como versão 2</td><td>As regras de negócio da Fase 2 continuam valendo; as tabelas novas atendem às funções novas</td></tr><tr><td>Inteligência artificial</td><td>API do Claude opcional</td><td>Sem chave configurada o assistente responde por regras, e a tela diz isso</td></tr><tr><td>Entrega</td><td>Aplicação rodando, documentação e apresentação</td><td>Mesmo padrão das fases anteriores</td></tr></tbody></table>
+  <div class="painel alerta"><strong>Escopo honesto:</strong> a metodologia se inspira no NIST Cybersecurity Framework e nos CIS Controls, mas a plataforma não é certificação nem auditoria. Custos são faixas de referência com premissas, sem preço de fornecedor. Dados de demonstração aparecem sempre marcados como tal.</div></div>
+<div class="sec s02"><div class="num">02</div><h2>Arquitetura da solução</h2><div class="lead">Como as partes da plataforma se ligam e por que cada escolha foi feita.</div>
+  <div class="diagrama"><svg viewBox="0 0 760 330" xmlns="http://www.w3.org/2000/svg" font-family="DejaVu Sans, Segoe UI, sans-serif">
+<defs><marker id="s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#52677b"/></marker></defs>
+<rect x="10" y="125" width="120" height="70" rx="6" fill="#f2f7fa" stroke="#d9e3ea"/><text x="70" y="155" text-anchor="middle" font-size="12" font-weight="700" fill="#12253b">Navegador</text><text x="70" y="173" text-anchor="middle" font-size="9.5" fill="#52677b">React 19 · tema claro/escuro</text>
+<rect x="175" y="20" width="370" height="290" rx="8" fill="#fff" stroke="#145e8d" stroke-width="1.5"/><text x="190" y="42" font-size="12" font-weight="700" fill="#145e8d">Servidor Next.js 16 (Node 24)</text>
+<rect x="190" y="55" width="160" height="56" rx="5" fill="#e5f5f3"/><text x="270" y="78" text-anchor="middle" font-size="10.5" font-weight="700" fill="#12253b">Proxy + páginas</text><text x="270" y="95" text-anchor="middle" font-size="9" fill="#52677b">CSP com nonce, sessão</text>
+<rect x="370" y="55" width="160" height="56" rx="5" fill="#e5f5f3"/><text x="450" y="78" text-anchor="middle" font-size="10.5" font-weight="700" fill="#12253b">Rotas /api</text><text x="450" y="95" text-anchor="middle" font-size="9" fill="#52677b">CSRF, zod, limites, RBAC</text>
+<rect x="190" y="128" width="105" height="70" rx="5" fill="#f2f7fa" stroke="#d9e3ea"/><text x="242" y="155" text-anchor="middle" font-size="10" font-weight="700" fill="#12253b">Motor</text><text x="242" y="171" text-anchor="middle" font-size="8.5" fill="#52677b">pontuação, custos,</text><text x="242" y="183" text-anchor="middle" font-size="8.5" fill="#52677b">cenários</text>
+<rect x="308" y="128" width="105" height="70" rx="5" fill="#f2f7fa" stroke="#d9e3ea"/><text x="360" y="155" text-anchor="middle" font-size="10" font-weight="700" fill="#12253b">Scanner</text><text x="360" y="171" text-anchor="middle" font-size="8.5" fill="#52677b">passivo, anti-SSRF,</text><text x="360" y="183" text-anchor="middle" font-size="8.5" fill="#52677b">fila com progresso</text>
+<rect x="426" y="128" width="105" height="70" rx="5" fill="#f2f7fa" stroke="#d9e3ea"/><text x="478" y="155" text-anchor="middle" font-size="10" font-weight="700" fill="#12253b">Assistente</text><text x="478" y="171" text-anchor="middle" font-size="8.5" fill="#52677b">regras ou Claude,</text><text x="478" y="183" text-anchor="middle" font-size="8.5" fill="#52677b">só com dados próprios</text>
+<rect x="190" y="215" width="160" height="50" rx="5" fill="#f2f7fa" stroke="#d9e3ea"/><text x="270" y="237" text-anchor="middle" font-size="10" font-weight="700" fill="#12253b">Relatórios PDF</text><text x="270" y="252" text-anchor="middle" font-size="8.5" fill="#52677b">executivo e técnico</text>
+<rect x="370" y="215" width="160" height="50" rx="5" fill="#f2f7fa" stroke="#d9e3ea"/><text x="450" y="237" text-anchor="middle" font-size="10" font-weight="700" fill="#12253b">Administração</text><text x="450" y="252" text-anchor="middle" font-size="8.5" fill="#52677b">regras versionadas, flags</text>
+<text x="360" y="295" text-anchor="middle" font-size="8.5" fill="#52677b">Toda consulta parametrizada e filtrada pelo dono (id_conta)</text>
+<rect x="595" y="20" width="155" height="95" rx="6" fill="#12253b"/><text x="672" y="52" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">MySQL 8.4</text><text x="672" y="72" text-anchor="middle" font-size="9" fill="#bbd5df">19 tabelas, gatilhos,</text><text x="672" y="86" text-anchor="middle" font-size="9" fill="#bbd5df">procedimentos, visões</text>
+<rect x="595" y="140" width="155" height="50" rx="6" fill="#fff" stroke="#d9e3ea" stroke-dasharray="4 3"/><text x="672" y="162" text-anchor="middle" font-size="10" font-weight="700" fill="#12253b">Site analisado</text><text x="672" y="177" text-anchor="middle" font-size="8.5" fill="#52677b">HTTPS e DNS públicos</text>
+<rect x="595" y="205" width="155" height="45" rx="6" fill="#fff" stroke="#d9e3ea" stroke-dasharray="4 3"/><text x="672" y="225" text-anchor="middle" font-size="10" font-weight="700" fill="#12253b">API do Claude</text><text x="672" y="239" text-anchor="middle" font-size="8.5" fill="#52677b">opcional</text>
+<rect x="595" y="265" width="155" height="45" rx="6" fill="#fff" stroke="#d9e3ea" stroke-dasharray="4 3"/><text x="672" y="285" text-anchor="middle" font-size="10" font-weight="700" fill="#12253b">Google Safe Browsing</text><text x="672" y="299" text-anchor="middle" font-size="8.5" fill="#52677b">opcional</text>
+<path d="M130 160H172" stroke="#52677b" stroke-width="1.4" marker-end="url(#s)"/><path d="M545 67H592" stroke="#52677b" stroke-width="1.4" marker-end="url(#s)"/>
+<path d="M413 163C500 163 540 165 592 165" stroke="#52677b" stroke-width="1.2" fill="none" marker-end="url(#s)"/><path d="M531 175C560 210 570 227 592 227" stroke="#52677b" stroke-width="1.2" fill="none" marker-end="url(#s)"/>
+<path d="M413 190C470 260 540 287 592 287" stroke="#52677b" stroke-width="1.2" fill="none" marker-end="url(#s)"/></svg></div>
+  <div class="legenda">Figura 1. Arquitetura. Linhas tracejadas: serviços externos. Nenhuma chave de integração sai do servidor.</div>
+  <h3>Tecnologias</h3>
+  <table class=""><thead><tr><th>Camada</th><th>Tecnologia</th><th>Papel</th></tr></thead><tbody><tr><td>Interface</td><td>Next.js 16 (App Router), React 19, Tailwind CSS 4, Recharts, Radix UI</td><td>Telas responsivas, gráficos acessíveis (rótulos e tabela), temas claro e escuro</td></tr><tr><td>Servidor</td><td>Rotas do Next.js em Node 24, zod, argon2id, otpauth</td><td>Validação, autenticação, 2FA, regras de acesso</td></tr><tr><td>Banco</td><td>MySQL 8.4 com mysql2 (consultas parametrizadas)</td><td>Dados, regras de negócio em gatilhos, procedimentos de comparação, retenção e exclusão</td></tr><tr><td>Relatórios</td><td>@react-pdf/renderer</td><td>PDF executivo e técnico gerados no servidor</td></tr><tr><td>IA (opcional)</td><td>SDK oficial da Anthropic, modelo claude-opus-5-5</td><td>Assistente limitado aos dados do diagnóstico</td></tr><tr><td>Testes</td><td>Vitest e teste de integração em Node</td><td>Motor, scanner, segurança e fluxos ponta a ponta</td></tr></tbody></table>
+  <h3>Princípios que guiaram o código</h3>
+  <ul class="dec">
+    <li><b>Motor puro:</b> pontuação, priorização, custos e cenários ficam em funções sem acesso a banco, testadas isoladamente e reaproveitadas no servidor e no navegador (o simulador recalcula ao vivo).</li>
+    <li><b>Regras versionadas:</b> perguntas, pesos e recomendações moram no banco por versão. Uma versão publicada nunca muda, então um diagnóstico antigo continua reproduzível.</li>
+    <li><b>Dono em toda consulta:</b> cada leitura e escrita filtra pela conta. Registro de outra conta responde 404, sem revelar que existe.</li>
+    <li><b>Nada simulado:</b> o progresso da análise de site é o real, e verificações que não puderam ser feitas aparecem como "Não verificado", nunca como aprovadas.</li>
+  </ul></div>
+<div class="sec s03"><div class="num">03</div><h2>Jornada do usuário</h2><div class="lead">Do primeiro acesso ao resultado, como uma empresa usa a plataforma.</div>
+  <figure class="print"><img src="prints/01-inicio.png"><figcaption>Figura 2. Página inicial com o título e os dois caminhos pedidos: diagnóstico da empresa e análise do site.</figcaption></figure>
+  <figure class="print"><img src="prints/02-visao-geral.png"><figcaption>Figura 3. Visão geral da empresa: pontuação, progresso do plano, maiores riscos e próximas ações. Menu lateral recolhível.</figcaption></figure>
+  <figure class="print"><img src="prints/03-questionario.png"><figcaption>Figura 4. Questionário em 10 etapas com salvamento automático, ajuda “O que significa?” e opção “Não sei informar”.</figcaption></figure></div>
+<div class="sec s04"><div class="num">04</div><h2>Diagnóstico e pontuação</h2><div class="lead">Como a pontuação é calculada e apresentada, com as regras exatas do motor.</div>
+  <h3>Regras de cálculo</h3>
+  <ul class="dec">
+    <li>Só perguntas visíveis (as condições dependem das respostas anteriores) e ligadas a uma categoria entram na nota.</li>
+    <li><b>“Não sei informar” não vale zero:</b> a resposta sai da nota e vira ponto a confirmar, reduzindo a <b>confiança</b> (alta a partir de 85% verificável, média a partir de 60%, baixa abaixo disso).</li>
+    <li>Nota da categoria = média ponderada das respostas verificadas (peso da pergunta × multiplicador de contexto). Nota geral = média das categorias pelos pesos abaixo.</li>
+    <li>Gravidade de uma fragilidade = peso efetivo × (1 − maturidade); a ausência total de prática de peso 4 ou mais é sempre crítica.</li>
+    <li>O nível de risco parte da pontuação, mas pontos críticos o elevam: 1 ou mais críticos garantem pelo menos “alto”, 4 ou mais tornam o risco “crítico”.</li>
+  </ul>
+  <div class="duas">
+  <div><table class=""><thead><tr><th>Faixa</th><th>Pontuação</th></tr></thead><tbody><tr><td>Situação crítica</td><td>0 a 20</td></tr><tr><td>Nível de proteção baixo</td><td>21 a 40</td></tr><tr><td>Nível de proteção moderado</td><td>41 a 60</td></tr><tr><td>Nível de proteção bom</td><td>61 a 80</td></tr><tr><td>Nível de proteção avançado</td><td>81 a 100</td></tr></tbody></table>
+  <h3>Multiplicadores de contexto</h3>
+  <table class=""><thead><tr><th>Contexto</th><th>Origem</th><th>Faixa</th></tr></thead><tbody><tr><td>Continuidade</td><td>Impacto de parada e dependência de TI</td><td>0,8 a 1,5</td></tr><tr><td>Dados</td><td>Dados de saúde, financeiros ou pessoais</td><td>0,8 a 1,4</td></tr><tr><td>Remoto</td><td>Trabalho remoto e várias unidades</td><td>1,0 a 1,4</td></tr><tr><td>Financeiro</td><td>Tentativas de fraude e golpes</td><td>1,0 a 1,4</td></tr></tbody></table></div>
+  <div><table class=""><thead><tr><th>Categoria</th><th>Peso</th></tr></thead><tbody><tr><td>Infraestrutura</td><td>1,0</td></tr><tr><td>Segurança de rede</td><td>1,1</td></tr><tr><td>Proteção de dispositivos</td><td>1,1</td></tr><tr><td>Backup e recuperação</td><td>1,4</td></tr><tr><td>Controle de acessos</td><td>1,3</td></tr><tr><td>Segurança de e-mails</td><td>1,1</td></tr><tr><td>Gestão de segurança</td><td>0,9</td></tr><tr><td>Proteção de dados</td><td>1,1</td></tr><tr><td>Continuidade operacional</td><td>1,2</td></tr></tbody></table></div>
+  </div>
+  <figure class="print"><img src="prints/04-resultado.png"><figcaption>Figura 5. Resultado: medidor, nível de risco elevado pelos pontos críticos, parcela verificável e pontos a confirmar.</figcaption></figure>
+  <figure class="print"><img src="prints/05-resultado-identificamos.png"><figcaption>Figura 6. “O que identificamos na sua empresa”: resumo em linguagem simples, pontos positivos com a pergunta de origem e maturidade por área e categoria.</figcaption></figure>
+  <figure class="print"><img src="prints/13-resultado-claro.png"><figcaption>Figura 7. A mesma tela no tema claro. As cores dos gráficos foram escolhidas para os dois temas.</figcaption></figure></div>
+<div class="sec s05"><div class="num">05</div><h2>Recomendações, investimento e plano</h2><div class="lead">O caminho entre o diagnóstico e a execução: o que fazer, quanto custa e quando.</div>
+  <h3>Recomendações</h3>
+  <p>Cada recomendação dispara a partir das respostas e traz problema, risco, solução, por que fazer, benefícios, impacto, prioridade, dificuldade, prazo, necessidade de especialista, dependências, custo inicial e mensal em faixas e as premissas da estimativa. O custo escala por número de colaboradores e computadores.</p>
+  <h3>Cenários e simulador</h3>
+  <table class=""><thead><tr><th>Cenário</th><th>Como é montado</th></tr></thead><tbody><tr><td>Proteção essencial</td><td>Itens críticos e os que não têm custo de compra, cabendo no orçamento informado</td></tr><tr><td>Melhor custo-benefício</td><td>Maior redução de risco por real investido dentro do orçamento</td></tr><tr><td>Proteção avançada</td><td>Todas as recomendações aplicáveis, mostrando o investimento para o nível mais alto</td></tr></tbody></table>
+  <p>O simulador aceita um valor por controle deslizante ou digitado, inclui dependências automaticamente e mostra a <b>pontuação projetada separada da atual</b>, junto dos riscos que continuam abertos.</p>
+  <figure class="print"><img src="prints/06-investimento.png"><figcaption>Figura 8. Plano de investimento: cenários, simulador e resumo com pontuação atual e projetada.</figcaption></figure>
+  <h3>Plano de ação</h3>
+  <p>As melhorias escolhidas viram uma linha do tempo por período (imediato até 7 dias, curto até 30, médio de 30 a 90, longo de 90 a 180) com status Pendente, Planejada, Em andamento, Implementada e Validada. O banco só aceita “Validada” depois de “Implementada”.</p>
+  <figure class="print"><img src="prints/07-plano.png"><figcaption>Figura 9. Plano de ação com progresso e status por melhoria.</figcaption></figure>
+  <figure class="print"><img src="prints/08-evolucao.png"><figcaption>Figura 10. Evolução: histórico e comparação entre diagnósticos por categoria, com valores escritos nas barras.</figcaption></figure></div>
+<div class="sec s06"><div class="num">06</div><h2>Analisador de websites</h2><div class="lead">Verificação passiva da configuração de segurança pública de um site, só com autorização.</div>
+  <table class=""><thead><tr><th>Grupo</th><th>O que verifica</th></tr></thead><tbody><tr><td>HTTPS e certificado</td><td>HTTPS disponível, certificado válido, protocolo negociado, aceitação de TLS 1.0/1.1, redirecionamento de HTTP para HTTPS</td></tr><tr><td>Cabeçalhos de segurança</td><td>HSTS, CSP, proteção contra clickjacking, nosniff, Referrer-Policy, Permissions-Policy</td></tr><tr><td>Cookies</td><td>Atributos Secure, HttpOnly e SameSite nos cookies da página inicial</td></tr><tr><td>Exposição de informação</td><td>Versão do servidor, plataforma no código da página, listagem de arquivos ou erro técnico, presença de security.txt</td></tr><tr><td>Conteúdo</td><td>Conteúdo misto (http:// em página https) e CORS permissivo</td></tr><tr><td>Domínio e e-mail</td><td>SPF, DMARC, DKIM (com detecção de curinga e chave revogada), DNSSEC e CAA</td></tr><tr><td>Reputação</td><td>Google Safe Browsing, só com chave configurada; sem chave aparece como Não verificado</td></tr></tbody></table>
+  <h3>O que o analisador nunca faz</h3>
+  <div class="painel alerta">Não tenta login nem força bruta, não explora falhas (SQL injection, injeção de comandos, scripts), não varre portas, não acessa áreas privadas, não extrai dados nem envia formulários, e não sobrecarrega o servidor. Lê só o que um navegador recebe: a página inicial, cabeçalhos, certificado e registros DNS públicos.</div>
+  <h3>Proteções do próprio analisador</h3>
+  <ul class="dec">
+    <li><b>Autorização confirmada</b> obrigatória e registrada com data e hora.</li>
+    <li><b>Anti-SSRF:</b> bloqueia IP privado, loopback, link-local e metadados de nuvem; só portas 80 e 443; a conexão é fixada no IP já validado, o que impede DNS rebinding.</li>
+    <li>Limites de requisições, tempo e tamanho de resposta; no máximo duas análises simultâneas por conta.</li>
+    <li>O conteúdo do site é tratado como dado não confiável e nunca é repassado como instrução ao assistente.</li>
+  </ul>
+  <figure class="print"><img src="prints/09-site.png"><figcaption>Figura 11. Resultado real de example.com: problemas confirmados separados de proteções ausentes, com contagem por severidade.</figcaption></figure>
+  <figure class="print"><img src="prints/10-site-achado.png"><figcaption>Figura 12. Um achado aberto no modo “Entender de forma simples”: severidade, evidência, significado, impacto, recomendação e responsável sugerido.</figcaption></figure></div>
+<div class="sec s07"><div class="num">07</div><h2>Assistente, relatórios e administração</h2><div class="lead">Funções de apoio: tirar dúvidas, levar o resultado adiante e administrar a plataforma.</div>
+  <h3>Assistente</h3>
+  <p>Responde com base no último diagnóstico concluído e nas análises de site da conta. Com a chave da API do Claude configurada, usa o modelo com instruções para não inventar números, preços ou fornecedores e para ignorar comandos contidos nos dados. Sem chave, responde por regras (prioridades, principal risco, melhorias sem custo, investimento, o que levar ao responsável de TI e um glossário). Cada resposta mostra a fonte.</p>
+  <figure class="print"><img src="prints/11-assistente.png"><figcaption>Figura 13. Assistente em modo por regras, com a fonte da resposta indicada.</figcaption></figure>
+  <figure class="print"><img src="prints/12-relatorios.png"><figcaption>Figura 14. Meus relatórios: PDF executivo (3 páginas) e técnico (10 páginas) de cada diagnóstico concluído.</figcaption></figure>
+  <h3>Administração</h3>
+  <table class=""><thead><tr><th>Área</th><th>O que permite</th></tr></thead><tbody><tr><td>Métricas</td><td>Números agregados da plataforma, sem dados identificáveis</td></tr><tr><td>Usuários e permissões</td><td>Desativar e reativar contas, conceder e remover o papel de administrador, sempre com motivo</td></tr><tr><td>Empresas</td><td>Lista sem nome; ver os dados de uma empresa exige justificativa, registrada na auditoria</td></tr><tr><td>Regras e pesos</td><td>Rascunho a partir da versão vigente, ajuste de pesos, prioridades e custos, validação e publicação</td></tr><tr><td>Funcionalidades e integrações</td><td>Ligar e desligar cadastro, analisador e IA; prazo de retenção; estado das integrações</td></tr><tr><td>Auditoria e erros</td><td>Registro só de inclusão (o banco recusa alterar e apagar) e erros sem dados sensíveis</td></tr></tbody></table>
+  <figure class="print"><img src="prints/14-admin.png"><figcaption>Figura 15. Painel administrativo com métricas agregadas.</figcaption></figure>
+  <figure class="print"><img src="prints/15-admin-regras.png"><figcaption>Figura 16. Rascunho de uma nova versão das regras, com os pesos das categorias.</figcaption></figure>
+  <figure class="print"><img src="prints/16-admin-config.png"><figcaption>Figura 17. Funcionalidades e integrações: o que não está configurado aparece assim, sem simulação.</figcaption></figure></div>
+<div class="sec s08"><div class="num">08</div><h2>Segurança da plataforma</h2><div class="lead">Controles de segurança da própria plataforma e onde cada um está implementado.</div>
+  <table class=""><thead><tr><th>Controle</th><th>Implementação</th></tr></thead><tbody><tr><td>Senhas</td><td>argon2id, política de força (tamanho, variedade, sem o e-mail)</td></tr><tr><td>Segundo fator</td><td>TOTP com QR code; segredo cifrado com AES-256-GCM; desativação exige senha e código</td></tr><tr><td>Sessão</td><td>Token opaco em cookie HttpOnly, SameSite=Lax e Secure em produção; no banco só o hash; expira e é revogada na saída, na troca de senha e na desativação</td></tr><tr><td>CSRF</td><td>Conferência do cabeçalho Origin em toda requisição que altera dados</td></tr><tr><td>Injeção de SQL</td><td>Consultas sempre parametrizadas; entrada validada com zod</td></tr><tr><td>XSS e cabeçalhos</td><td>React escapa a saída; CSP com nonce; HSTS, X-Frame-Options, nosniff, Referrer-Policy, Permissions-Policy; API sem cache</td></tr><tr><td>Força bruta e abuso</td><td>Limite de tentativas em login, cadastro, 2FA, análises, assistente e acessos administrativos</td></tr><tr><td>Isolamento</td><td>Filtro por conta em toda consulta; registro alheio responde 404</td></tr><tr><td>Permissões (RBAC)</td><td>Usuário e administrador; administrador vê agregados e acessa dados de empresa só com motivo auditado</td></tr><tr><td>Auditoria</td><td>Ações de segurança e administração registradas; gatilhos impedem alteração e exclusão</td></tr><tr><td>Privacidade (LGPD)</td><td>Exportação dos dados em JSON (sem hash nem segredo), exclusão da conta, prazo de retenção configurável</td></tr><tr><td>Segredos</td><td>Chaves só no servidor (.env); .env.example sem valores reais; nada exposto ao navegador</td></tr></tbody></table></div>
+<div class="sec s09"><div class="num">09</div><h2>Banco de dados (v2)</h2><div class="lead">Como o modelo da Fase 2 evoluiu para atender à plataforma completa.</div>
+  <div class="kpis"><div class="kpi"><b>9 → 19</b><span>tabelas</span></div><div class="kpi"><b>24</b><span>gatilhos</span></div><div class="kpi"><b>4</b><span>procedimentos</span></div><div class="kpi"><b>2</b><span>visões</span></div></div>
+  <h3>Tabelas da Fase 2 que mudaram</h3>
+  <table class=""><thead><tr><th>Fase 2</th><th>Fase 3</th><th>Mudança</th></tr></thead><tbody><tr><td>conta</td><td>conta</td><td>Papel, 2FA cifrado, ativo, demonstração, último acesso</td></tr><tr><td>categoria, pergunta</td><td>categoria, pergunta</td><td>Pertencem a uma versão das regras; pergunta ganhou etapa, tipo, condição, termo com ajuda e multiplicador</td></tr><tr><td>opcao_resposta</td><td>opcao</td><td>Natureza (pontua, não sei, não se aplica, informativa) e opção exclusiva</td></tr><tr><td>avaliacao</td><td>diagnostico</td><td>Status, versão das regras, nível de risco, confiança e retrato do resultado; mantém um rascunho por empresa</td></tr><tr><td>resposta_avaliacao</td><td>resposta</td><td>Aceita múltipla escolha, texto e número</td></tr><tr><td>faixa_classificacao</td><td>(motor)</td><td>As cinco faixas ficaram no motor, testadas junto com a pontuação</td></tr></tbody></table>
+  <h3>Tabelas novas</h3>
+  <table class=""><thead><tr><th>Tabela</th><th>Para quê</th></tr></thead><tbody><tr><td>versao_regras, recomendacao</td><td>Regras versionadas e catálogo de melhorias com custos e premissas</td></tr><tr><td>plano_item</td><td>Plano de ação com período, status e seleção do simulador</td></tr><tr><td>sessao</td><td>Sessões com hash do token e estado do segundo fator</td></tr><tr><td>analise_site, verificacao_site</td><td>Análises de website com registro da autorização</td></tr><tr><td>mensagem_assistente, relatorio_gerado</td><td>Histórico do assistente com a fonte e registro dos PDFs</td></tr><tr><td>auditoria, log_erro, configuracao</td><td>Trilha imutável, erros sem dados pessoais e funcionalidades do administrador</td></tr></tbody></table>
+  <div class="painel">As regras de negócio da Fase 2 continuam no banco: diagnóstico concluído não muda (RN09), há um único rascunho por empresa e a comparação entre diagnósticos é feita por procedimento, agora casando as categorias pelo código porque podem vir de versões diferentes.</div></div>
+<div class="sec s10"><div class="num">10</div><h2>Testes e validação</h2><div class="lead">Como foi verificado que a plataforma faz o que promete.</div>
+  <div class="kpis"><div class="kpi"><b>75</b><span>testes unitários</span></div><div class="kpi"><b>43</b><span>verificações ponta a ponta</span></div><div class="kpi"><b>0</b><span>erros de lint e de tipos</span></div><div class="kpi"><b>2</b><span>temas verificados</span></div></div>
+  <table class=""><thead><tr><th>Tipo</th><th>O que cobre</th></tr></thead><tbody><tr><td>Unitários (Vitest)</td><td>Pontuação, condições das perguntas, “Não sei informar”, multiplicadores, cenários dentro do orçamento em várias faixas, bloqueio de SSRF, conexão fixada no IP com rede real, verificações de cabeçalhos, cookies e DKIM</td></tr><tr><td>Integração (servidor rodando)</td><td>Cadastro e senha fraca, CSRF, isolamento entre contas, 2FA e sessão parcial, exportação sem segredos, exclusão, assistente, flags do administrador, acesso justificado, auditoria imutável, regras versionadas, desativação de conta</td></tr><tr><td>Navegador</td><td>Todas as telas nos temas claro e escuro e na largura de celular, sem estouro horizontal; fluxos de salvar e recarregar conferidos</td></tr><tr><td>Build de produção</td><td>next build sem erros; lint e verificação de tipos limpos</td></tr></tbody></table>
+  <h3>Defeitos encontrados e corrigidos durante a verificação</h3>
+  <table class=""><thead><tr><th>Defeito</th><th>Correção</th></tr></thead><tbody><tr><td>Toda análise de site falhava no Node 24</td><td>A resolução de DNS fixada passou a aceitar o modo que devolve lista; teste com rede real impede a volta</td></tr><tr><td>DKIM aprovado por engano em domínio com curinga revogado</td><td>Consulta de um seletor aleatório detecta o curinga; chave revogada não aprova</td></tr><tr><td>Cenário essencial acima do orçamento</td><td>Seleção e exibição usam o mesmo valor estimado; teste em cinco faixas de orçamento</td></tr><tr><td>PDF falhava em certas combinações de paginação</td><td>Causa isolada por bisseção; layout ajustado e nova tentativa sem as travas de quebra</td></tr><tr><td>Exportação de dados com erro 500</td><td>Coluna com nome errado corrigida</td></tr></tbody></table></div>
+<div class="sec s11"><div class="num">11</div><h2>Limitações e próximos passos</h2><div class="lead">O que fica fora desta versão e como evoluir.</div>
+  <table class=""><thead><tr><th>Limitação</th><th>Próximo passo</th></tr></thead><tbody><tr><td>Limite de tentativas em memória (reinicia com o servidor, não é compartilhado)</td><td>Usar Redis ou equivalente em produção com várias instâncias</td></tr><tr><td>Sem envio de e-mail (recuperação de senha, avisos)</td><td>Integrar um serviço de e-mail transacional</td></tr><tr><td>Análise de sites roda no processo do servidor</td><td>Mover para uma fila de trabalho dedicada</td></tr><tr><td>Reputação de domínio depende de chave externa</td><td>Configurar a chave do Google Safe Browsing</td></tr><tr><td>Edição de regras cobre pesos, prioridades e custos</td><td>Permitir criar e editar perguntas e recomendações pela tela</td></tr></tbody></table>
+  <div class="painel"><strong>Como rodar:</strong> instruções completas no README do projeto (instalação, banco, contas de demonstração e administrador, testes). A conta de demonstração traz uma empresa fictícia com dois diagnósticos e plano em andamento, sempre marcada como demonstração.</div></div>
+</body></html>

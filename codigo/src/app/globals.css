@@ -1,0 +1,106 @@
+@import "tailwindcss";
+
+/* Tema escuro é o padrão; a classe .claro no <html> troca para o tema claro. */
+:root {
+  --fundo: #060a13;
+  --fundo-2: #0a101d;
+  --cartao: #0e1625;
+  --cartao-2: #121c2e;
+  --borda: #1c2a40;
+  --borda-forte: #2a3b57;
+  --texto: #e7edf7;
+  --texto-2: #a3b1c6;
+  --texto-3: #6f7f97;
+  --primaria: #3b82f6;
+  --primaria-forte: #2563eb;
+  --primaria-suave: rgba(59, 130, 246, 0.14);
+  --ciano: #22d3ee;
+  --sucesso: #10b981;
+  --sucesso-suave: rgba(16, 185, 129, 0.14);
+  --alerta: #f59e0b;
+  --alerta-suave: rgba(245, 158, 11, 0.14);
+  --laranja: #f97316;
+  --laranja-suave: rgba(249, 115, 22, 0.14);
+  --perigo: #ef4444;
+  --perigo-suave: rgba(239, 68, 68, 0.14);
+  --neutro-suave: rgba(148, 163, 184, 0.14);
+  /* Séries categóricas (validadas: scripts do dataviz, superfícies clara e escura) */
+  --serie-1: #338ced;
+  --serie-2: #e24d8b;
+  --sombra: 0 1px 0 rgba(255, 255, 255, 0.03) inset, 0 10px 30px -12px rgba(0, 0, 0, 0.6);
+  color-scheme: dark;
+}
+
+:root.claro {
+  --fundo: #f5f7fb;
+  --fundo-2: #eef2f8;
+  --cartao: #ffffff;
+  --cartao-2: #f8fafc;
+  --borda: #e3e8f0;
+  --borda-forte: #cbd5e1;
+  --texto: #0f172a;
+  --texto-2: #475569;
+  --texto-3: #64748b;
+  --primaria: #2563eb;
+  --primaria-forte: #1d4ed8;
+  --primaria-suave: rgba(37, 99, 235, 0.1);
+  --sucesso: #059669;
+  --sucesso-suave: rgba(5, 150, 105, 0.1);
+  --alerta: #d97706;
+  --alerta-suave: rgba(217, 119, 6, 0.12);
+  --laranja: #ea580c;
+  --laranja-suave: rgba(234, 88, 12, 0.1);
+  --perigo: #dc2626;
+  --perigo-suave: rgba(220, 38, 38, 0.1);
+  --neutro-suave: rgba(100, 116, 139, 0.12);
+  --serie-1: #257de0;
+  --serie-2: #ee7fac;
+  --sombra: 0 1px 2px rgba(15, 23, 42, 0.04), 0 8px 24px -12px rgba(15, 23, 42, 0.12);
+  color-scheme: light;
+}
+
+@theme inline {
+  --color-fundo: var(--fundo);
+  --color-fundo-2: var(--fundo-2);
+  --color-cartao: var(--cartao);
+  --color-cartao-2: var(--cartao-2);
+  --color-borda: var(--borda);
+  --color-borda-forte: var(--borda-forte);
+  --color-texto: var(--texto);
+  --color-texto-2: var(--texto-2);
+  --color-texto-3: var(--texto-3);
+  --color-primaria: var(--primaria);
+  --color-primaria-forte: var(--primaria-forte);
+  --color-primaria-suave: var(--primaria-suave);
+  --color-ciano: var(--ciano);
+  --color-sucesso: var(--sucesso);
+  --color-sucesso-suave: var(--sucesso-suave);
+  --color-alerta: var(--alerta);
+  --color-alerta-suave: var(--alerta-suave);
+  --color-laranja: var(--laranja);
+  --color-laranja-suave: var(--laranja-suave);
+  --color-perigo: var(--perigo);
+  --color-perigo-suave: var(--perigo-suave);
+  --color-neutro-suave: var(--neutro-suave);
+  --font-sans: var(--fonte-inter), ui-sans-serif, system-ui, sans-serif;
+  --shadow-cartao: var(--sombra);
+}
+
+html, body { background: var(--fundo); color: var(--texto); }
+body { font-feature-settings: "cv11", "ss01"; -webkit-font-smoothing: antialiased; }
+::selection { background: var(--primaria-suave); }
+*:focus-visible { outline: 2px solid var(--primaria); outline-offset: 2px; border-radius: 6px; }
+
+.grade-fundo {
+  background-image: radial-gradient(circle at 1px 1px, color-mix(in srgb, var(--texto) 7%, transparent) 1px, transparent 0);
+  background-size: 28px 28px;
+}
+.brilho-primario { background: radial-gradient(600px circle at 50% 0%, var(--primaria-suave), transparent 70%); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
+
+@media print {
+  .nao-imprimir { display: none !important; }
+}
