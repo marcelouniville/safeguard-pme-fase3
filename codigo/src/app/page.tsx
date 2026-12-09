@@ -6,7 +6,7 @@ import {
 import { Logo } from "@/components/logo";
 import { AlternarTema } from "@/components/tema";
 import { BotaoLink, Cartao, Selo } from "@/components/ui";
-import { usuarioAtual } from "@/server/sessao";
+import { acessoLivre, usuarioAtual } from "@/server/sessao";
 
 const CATEGORIAS = [
   { icone: Server, nome: "Infraestrutura", texto: "Servidores, arquivos e manutenção dos equipamentos." },
@@ -60,7 +60,7 @@ export default async function Inicio() {
         </nav>
         <div className="flex items-center gap-2">
           <AlternarTema />
-          {usuario ? <BotaoLink href="/painel">Abrir painel</BotaoLink> : (
+          {usuario || acessoLivre ? <BotaoLink href="/painel">{usuario ? "Abrir painel" : "Abrir plataforma"}</BotaoLink> : (
             <>
               <BotaoLink href="/entrar" variante="fantasma">Entrar</BotaoLink>
               <BotaoLink href="/cadastro" className="hidden sm:inline-flex">Criar conta</BotaoLink>

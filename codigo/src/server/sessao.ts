@@ -11,6 +11,9 @@ const DURACAO_MS = 12 * 3_600_000; // validade absoluta
 const OCIOSA_MS = 2 * 3_600_000; // encerra após 2 h sem uso
 const DURACAO_2FA_MS = 10 * 60_000; // tempo para digitar o código do 2FA
 
+/** Sem tela de login: quem chega entra direto na conta de demonstração. Desligue com ACESSO_LIVRE=false. */
+export const acessoLivre = process.env.ACESSO_LIVRE !== "false";
+
 export interface Usuario {
   id: number;
   nome: string;
@@ -91,7 +94,7 @@ export async function usuarioAtual(): Promise<Usuario | null> {
 /** Para páginas: redireciona para o login quando não há sessão completa. */
 export async function exigirUsuario(): Promise<Usuario> {
   const u = await sessaoAtual();
-  if (!u) redirect("/entrar");
+  if (!u) redirect(acessoLivre ? "/api/auth/demo" : "/entrar");
   if (!u.segundoFatorOk) redirect("/entrar/verificacao");
   return u;
 }

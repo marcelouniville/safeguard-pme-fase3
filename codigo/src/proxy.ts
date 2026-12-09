@@ -26,7 +26,8 @@ export function proxy(request: NextRequest) {
   const protegida = request.nextUrl.pathname.startsWith("/painel") || request.nextUrl.pathname.startsWith("/admin");
   if (protegida && !request.cookies.has(COOKIE)) {
     const url = request.nextUrl.clone();
-    url.pathname = "/entrar";
+    // Acesso livre (padrão): entra direto na conta de demonstração. ACESSO_LIVRE=false volta a exigir login.
+    url.pathname = process.env.ACESSO_LIVRE !== "false" ? "/api/auth/demo" : "/entrar";
     url.search = `?volta=${encodeURIComponent(request.nextUrl.pathname)}`;
     return NextResponse.redirect(url);
   }

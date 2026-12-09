@@ -62,6 +62,10 @@ Abra o endereço de `APP_URL`. Para produção, use `npm run build` e depois `np
 | `admin@safeguard.local` | Administração da plataforma |
 | `demo@safeguard.local` | Empresa fictícia "Clínica Exemplo", com dois diagnósticos (27 e 41 pontos), plano de ação em andamento e evolução. Todas as telas mostram o selo **Dados de demonstração** |
 
+### Acesso sem login (padrão)
+
+Com `ACESSO_LIVRE=true` (o padrão), não há tela de login: o botão **Abrir plataforma** e qualquer endereço do painel entram direto na conta de demonstração. Todos os visitantes compartilham essa conta; `npm run db:reset` restaura os dados originais. A administração continua exigindo login (em `/entrar`), e a conta de demonstração não tem acesso a ela. Para voltar a exigir login e cadastro, use `ACESSO_LIVRE=false`.
+
 ### Assistente com IA (opcional)
 
 Coloque uma chave em `ANTHROPIC_API_KEY`. O modelo padrão é `claude-opus-5-5` e pode ser trocado em `ANTHROPIC_MODEL`. A chave fica só no servidor.
